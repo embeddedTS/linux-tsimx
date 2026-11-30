@@ -830,9 +830,9 @@
 		#size-cells = <0>;
 
 		spi_adc: adc@0 {
-			compatible = "ti,adc121s021";
+			compatible = "ti,adc121s";
 			reg = <0>;
-			vref-supply = <&reg_vref_3v3>;
+			vcc-supply = <&reg_vref_3v3>;
 			spi-max-frequency = <2000000>;
 			#io-channel-cells = <1>;
 		};
