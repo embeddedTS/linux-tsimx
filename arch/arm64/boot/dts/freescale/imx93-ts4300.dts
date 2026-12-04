@@ -1029,5 +1029,5 @@
 };
 
 &ocotp {
-	status = "disabled";
+	status = "okay";
 };

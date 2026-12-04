@@ -844,7 +844,7 @@
 };
 
 &ocotp {
-	status = "disabled";
+	status = "okay";
 };
 
 &sai1 {
