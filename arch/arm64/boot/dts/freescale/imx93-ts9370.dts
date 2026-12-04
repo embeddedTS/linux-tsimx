@@ -1368,7 +1368,7 @@
 };
 
 &ocotp {
-	status = "disabled";
+	status = "okay";
 };
 
 &media_blk_ctrl {
